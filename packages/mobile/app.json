@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "icon": "./assets/icon.png",
+    "android": {
+      "package": "1000",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#000000"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "extra": {
+      "apiUrl": "https://13h8wzwflr1o60b4g6se1-preview-4200.runable.site/",
+      "router": {},
+      "eas": {
+        "projectId": "81bc530b-6e13-4a45-a9ca-67602deba648"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "com.thousand-k9z2.runable",
+      "supportsTablet": true,
+      "infoPlist": {
+        "UIBackgroundModes": []
+      }
+    },
+    "splash": {
+      "resizeMode": "cover",
+      "backgroundColor": "#000000"
+    },
+    "name": "1000",
+    "slug": "paavbhaji-slug",
+    "version": "1.0.0",
+    "scheme": "thousand",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font"
+    ],
+    "owner": "sakshamreds-organization"
+  }
+}
